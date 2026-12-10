@@ -14,7 +14,7 @@
 		<PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.1" />
 	</ItemGroup>
 	<ItemGroup>
-		<PackageReference Include="Krosoft.Extensions.Core" Version="2026.11.27.14276" />
+		<PackageReference Include="Krosoft.Extensions.Core" Version="2026.12.9.14841" />
 		<PackageReference Include="StackExchange.Redis" Version="2.12.14" />
 	</ItemGroup>
 </Project>
